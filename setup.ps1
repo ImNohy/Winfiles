@@ -1,0 +1,35 @@
+$Repo = $PSScriptRoot
+$Config = "$HOME\.config"
+
+function Link-Item ($LinkPath, $TargetPath) {
+    if (-not (Test-Path $TargetPath)) {
+        Write-Warning "Target missing, skipping: $TargetPath"
+        return
+    }
+
+    if (Get-Item $LinkPath -Force -ErrorAction SilentlyContinue) {
+        Remove-Item $LinkPath -Force -Recurse
+    }
+
+    New-Item -ItemType SymbolicLink -Path $LinkPath -Target $TargetPath | Out-Null
+    Write-Host "Linked: $LinkPath -> $TargetPath"
+}
+
+Write-Host "Linking files from: $Repo"
+
+New-Item -ItemType Directory -Force -Path "$Config" | Out-Null
+
+# whkd
+Link-Item "$Config\whkdrc" "$Repo\whkdrc"
+
+# komorebi
+New-Item -ItemType Directory -Force -Path "$Config\komorebi" | Out-Null
+Link-Item "$Config\komorebi\applications.json" "$Repo\komorebi\applications.json"
+Link-Item "$Config\komorebi\komorebi.json" "$Repo\komorebi\komorebi.json"
+
+# yasb (files + CSS subfolders)
+New-Item -ItemType Directory -Force -Path "$Config\yasb" | Out-Null
+Link-Item "$Config\yasb\config.yaml" "$Repo\yasb\config.yaml"
+Link-Item "$Config\yasb\styles.css" "$Repo\yasb\styles.css"
+Link-Item "$Config\yasb\general" "$Repo\yasb\general"
+Link-Item "$Config\yasb\modules" "$Repo\yasb\modules"
