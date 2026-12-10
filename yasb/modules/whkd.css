@@ -1,0 +1,78 @@
+.whkd-popup {
+    background-color: var(--base);
+}
+
+.whkd-popup .edit-config-button {
+    padding: 4px;
+    color: var(--highlightLow);
+    font-weight: 600;
+    font-size: 14px;
+    background-color: var(--rose);
+    border-radius: 4px;
+
+    transition: background-color var(--timing-medium);
+    cursor: pointer;
+}
+
+.whkd-popup .edit-config-button:hover {
+    background-color: var(--roseHover);
+}
+
+.whkd-popup .edit-config-button:pressed {
+    background-color: var(--rosePressed);
+}
+
+.whkd-popup .keybind-buttons-container {
+    min-width: 240px;
+}
+
+.whkd-popup .keybind-button {
+    padding: 4px 8px;
+    font-weight: 600;
+    font-size: 14px;
+    font-family: 'JetBrainsMono NFP';
+    background-color: var(--overlay);
+    border: 1px solid var(--highlightHigh);
+    border-bottom: 2px solid var(--highlightHigh);
+    border-radius: 4px;
+}
+
+.whkd-popup .keybind-row:hover {
+    border-radius: 8px;
+}
+
+.whkd-popup .keybind-row:hover {
+    background-color: var(--highlightMed);
+}
+
+.whkd-popup .plus-separator {
+    font-weight: 700;
+    border: none
+}
+
+.whkd-popup .filter-input {
+    min-height: 32px;
+    padding: 0px 8px;
+    font-size: 14px;
+    background-color: var(--surface);
+    border-radius: 4px;
+}
+
+.whkd-popup .filter-input:focus {
+    border: 1px solid var(--foam);
+}
+
+
+.whkd-popup .keybind-command {
+    font-size: 14px;
+}
+
+.whkd-popup .keybind-header {
+    margin-top: 20px;
+    padding: 8px 0;
+    color: var(--gold);
+    font-weight: 600;
+    font-size: 16px;
+
+    border-bottom: 1px solid var(--highlightMed);
+}

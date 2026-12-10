@@ -1,0 +1,8 @@
+.tooltip {
+    margin-top: 4px;
+    padding: 6px 12px;
+    font-family: "JetBrainsMono NFP";
+    background-color: var(--overlay);
+    border: 1px solid var(--highlightHigh);
+    border-radius: 2px;
+}

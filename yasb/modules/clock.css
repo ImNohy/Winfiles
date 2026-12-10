@@ -1,0 +1,67 @@
+.clock-widget {
+    padding: 0 16px;
+    border-top: 2px solid var(--rose);
+
+    cursor: pointer;
+}
+
+.clock-widget .label {
+    color: var(--rose);
+    font-weight: 900;
+    font-family: "JetBrainsMono NFP";
+}
+
+.calendar {
+    min-width: 600px;
+    background-color: var(--surface);
+    border: 1px solid var(--highlightHigh);
+    border-radius: 2px;
+}
+
+CustomCalendar {
+    min-width: 375px;
+}
+
+.calendar .calendar-table {
+    min-width: 375px;
+    max-width: 375px;
+    font-weight: 400;
+    font-size: 16px;
+    font-family: "Paper Mono";
+    background-color: transparent;
+}
+
+.calendar .calendar-table::item {
+    margin: 0px 4px;
+    color: var(--subtle);
+    background-color: transparent;
+}
+
+.calendar .calendar-table::item:selected {
+    color: var(--highlightLow);
+    font-weight: 900;
+    background-color: var(--rose);
+    border-radius: 2px;
+}
+
+.calendar .day-label {
+    margin-top: 20px;
+    font-weight: 700;
+    font-size: 16px;
+    font-family: "Paper Mono";
+}
+
+.calendar .month-label {
+    font-size: 16px;
+    font-family: "Paper Mono";
+}
+
+.calendar .date-label {
+    margin-top: -20px;
+    font-weight: 900;
+    font-size: 88px;
+}
+
+.calendar .holiday-label {
+    font-size: 14px;
+}

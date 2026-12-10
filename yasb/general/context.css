@@ -1,0 +1,54 @@
+.context-menu {
+    padding: 6px 0px;
+    font-size: 12px;
+    background-color: var(--overlay);
+    border: 1px solid var(--highlightHigh);
+}
+
+.context-menu::item,
+.context-menu .menu-checkbox,
+.context-menu .menu-checkbox .checkbox {
+    min-width: 100px;
+    margin: 2px 6px;
+    padding: 6px 12px;
+    font-size: 12px;
+    border-radius: 2px;
+}
+
+.context-menu::item:selected,
+.context-menu .menu-checkbox:hover  {
+    background-color: var(--highlightMed);
+}
+
+.context-menu::item:disabled,
+.context-menu .menu-checkbox .checkbox:unchecked {
+    color: var(--muted);
+    background-color: transparent;
+}
+
+.context-menu::right-arrow {
+    width: 8px;
+    height: 8px;
+    padding-right: 24px;
+}
+
+.context-menu::separator {
+    height: 1px;
+    margin: 4px 8px;
+    background-color: var(--highlightMed);
+}
+
+.context-menu .menu-checkbox .checkbox::indicator {
+    width: 12px;
+    height: 12px;
+    margin-right: 8px;
+    border-radius: 2px;
+}
+
+.context-menu .menu-checkbox .checkbox::indicator:checked {
+    background: var(--rose);
+}
+
+.context-menu .menu-checkbox .checkbox::indicator:unchecked {
+    background: var(--base);
+}

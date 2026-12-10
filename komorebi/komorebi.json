@@ -1,0 +1,110 @@
+{
+    "$schema": "https://githubusercontent.com",
+    "app_specific_configuration_path": "$Env:KOMOREBI_CONFIG_HOME/applications.json",
+
+    "animation": {
+        "enabled": false
+    },
+
+    "border": true,
+    "border_colours": {
+        "floating": "#9ccfd8",
+        "single": "#c4a7e7",
+        "monocle": "#eb6f92",
+        "stack": "#f6c177",
+        "unfocused": "#403d52",
+        "unfocused_locked": "#eb6f92"
+    },
+    "border_implementation": "Komorebi",
+    "border_offset": 0,
+    "border_style": "System",
+    "border_width": 2,
+
+    "default_container_padding": 0,
+    "default_workspace_padding": 0,
+
+    "window_container_behaviour": "Create",
+    "window_hiding_behaviour": "Cloak",
+
+    "transparency": false,
+
+    "layout_defaults": {
+        "Scrolling": {
+            "layout_options": {
+                "scrolling": {
+                    "columns": 2
+                }
+            }
+        }
+    },
+
+    "monitors": [
+        {
+            "workspaces": [
+                { "name": "Main", "layout": "Scrolling" },
+                {
+                    "name": "Web",
+                    "layout": "Scrolling",
+                    "initial_workspace_rules": [
+                        {
+                            "kind": "Exe",
+                            "id": "zen.exe",
+                            "matching_strategy": "Equals"
+                        }
+                    ]
+                },
+                {
+                    "name": "AyuGram",
+                    "layout": "Scrolling",
+                    "initial_workspace_rules": [
+                        {
+                            "kind": "Exe",
+                            "id": "AyuGram.exe",
+                            "matching_strategy": "Equals"
+                        }
+                    ]
+                },
+                { "name": "4", "layout": "Scrolling" },
+                { "name": "5", "layout": "Scrolling" },
+                { "name": "6", "layout": "Scrolling" },
+                { "name": "7", "layout": "Scrolling" }
+            ]
+        }
+    ],
+
+    "stackbar": {
+        "height": 16,
+        "label": "Title",
+        "mode": "OnStack",
+        "tabs": {
+            "width": 150,
+            "font_size": 16,
+            "font_family": "Segoe UI",
+            "focused_text": "#FB2372",
+            "unfocused_text": "#b3b3b3",
+            "background": "#1b1b1b"
+        }
+    },
+
+    "floating_applications": [
+        [
+            {
+                "kind": "Exe",
+                "id": "zen.exe"
+            },
+            {
+                "kind": "Class",
+                "id": "MozillaWindowClass"
+            },
+            {
+                "kind": "Title",
+                "id": "Library"
+            }
+        ],
+
+        {
+            "kind": "Exe",
+            "id": "yasb.exe"
+        }
+    ]
+}

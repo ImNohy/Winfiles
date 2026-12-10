@@ -1,0 +1,36 @@
+.systray {
+    border-top: 2px solid var(--iris);
+}
+
+.systray .unpinned-visibility-btn {
+    margin: 2px;
+    padding: 0px 6px;
+    font-size: 12px;
+    font-family: "JetBrainsMono NFP";
+    background-color: transparent;
+    border: 1px solid transparent;
+    border-radius: 4px;
+    transition: all var(--timing-medium);
+}
+
+.systray .unpinned-visibility-btn:hover {
+    background-color: var(--highlightMed);
+    border-color: var(--highlightHigh);
+}
+
+.systray .button {
+    margin: 2px;
+    padding: 4px;
+    background-color: transparent;
+    border-radius: 4px;
+    transition: all var(--timing-medium);
+    cursor: pointer;
+}
+
+.systray .button:hover {
+    background-color: var(--highlightMed);
+}
+
+.systray .button:pressed {
+    background-color: var(--highlightHigh);
+}

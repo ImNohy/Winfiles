@@ -1,0 +1,62 @@
+.language-menu {
+    min-width: 300px;
+    background-color: var(--surface);
+    border: 1px solid var(--highlightHigh);
+    border-radius: 2px;
+}
+
+.language-widget .label {
+    font-weight: 900;
+    font-family: "JetBrainsMono NFP";
+}
+
+.language-menu .header {
+    margin-bottom: 2px;
+    padding: 12px;
+    font-weight: 600;
+    font-size: 14px;
+    border-bottom: 1px solid var(--highlightMed);
+}
+
+.language-menu .footer {
+    margin-top: 2px;
+    padding: 12px;
+    color: var(--subtle);
+    font-weight: 600;
+    font-size: 12px;
+    border-top: 1px solid var(--highlightMed);
+}
+
+.language-menu .footer:hover {
+    color: var(--text);
+}
+
+.language-menu .language-item {
+    margin: 2px 4px;
+    padding: 6px 12px;
+    border-radius: 2px;
+}
+
+.language-menu .language-item.active,
+.language-menu .language-item.active:hover {
+    background-color: var(--highlightMed);
+}
+
+.language-menu .language-item:hover {
+    background-color: var(--overlay);
+}
+
+.language-menu .language-item .icon {
+    margin-right: 8px;
+    font-size: 16px;
+}
+
+.language-menu .language-item .name {
+    font-weight: 600;
+    font-size: 14px;
+}
+
+.language-menu .language-item .layout {
+    font-weight: 600;
+    font-size: 12px;
+}

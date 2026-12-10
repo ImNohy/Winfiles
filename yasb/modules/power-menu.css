@@ -1,0 +1,103 @@
+.power-menu-widget {
+    border-top: 2px solid var(--love);
+}
+
+.power-menu-widget .icon {
+    margin-bottom: 2px;
+    color: var(--love);
+    font-size: 16px;
+}
+
+.power-menu-widget .widget-container {
+    margin: 2px;
+    padding: 0px 8px;
+    background-color: transparent;
+    border-radius: 4px;
+    transition: all var(--timing-medium);
+    cursor: pointer;
+}
+
+.power-menu-widget .widget-container:hover {
+    background-color: var(--highlightMed);
+}
+
+.power-menu-widget .widget-container:pressed {
+    background-color: var(--highlightHigh);
+}
+
+.power-menu-overlay {
+    background-color: var(--base);
+}
+
+.power-menu-popup {
+    min-width: 340px;
+    padding: 18px;
+    background-color: var(--surface);
+    border: 1px solid var(--highlightMed);
+    border-top: 2px solid var(--rose);
+    border-bottom: 1px solid var(--highlightMed);
+    border-radius: 2px;
+    border-bottom-right-radius: 0;
+    border-bottom-left-radius: 0;
+}
+
+.power-menu-popup .button {
+    min-width: 340px;
+    min-height: 64px;
+    margin: 4px 0;
+    padding: 0 24px;
+    background-color: var(--overlay);
+    border: 1px solid transparent;
+    border-left: 3px solid transparent;
+    border-radius: 2px;
+}
+
+.power-menu-popup .button .icon {
+    min-width: 32px;
+    margin-top: 18px;
+    color: var(--text);
+    font-size: 20px;
+}
+
+.power-menu-popup .button.hover {
+    background-color: var(--highlightLow);
+    border-color: var(--highlightMed);
+    border-left-color: var(--rose);
+}
+
+.power-menu-popup .button.hover .icon {
+    color: var(--rose);
+}
+
+.power-menu-popup .button.shutdown.hover {
+    border-left-color: var(--love);
+}
+
+.power-menu-popup .button.shutdown.hover .icon {
+    color: var(--love);
+}
+
+.power-menu-popup .button.restart.hover {
+    border-left-color: var(--gold);
+}
+
+.power-menu-popup .button.restart.hover .icon {
+    color: var(--gold);
+}
+
+.power-menu-overlay .uptime {
+    min-width: 428px;
+    max-width: 428px;
+    margin-bottom: 214px;
+    margin-left: 468px;
+    padding: 12px 0;
+    color: var(--subtle);
+    font-size: 14px;
+    font-family: "Paper Mono";
+    background-color: var(--surface);
+    border: 1px solid var(--highlightMed);
+    border-top: none;
+    border-radius: 2px;
+    border-top-left-radius: 0;
+    border-top-right-radius: 0;
+}

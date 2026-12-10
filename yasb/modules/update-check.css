@@ -1,0 +1,25 @@
+.update-check-widget {
+    border-top: 2px solid var(--foam);
+}
+
+.update-check-widget .label {
+    margin-left: 4px;
+    font-weight: 900;
+    font-family: "JetBrainsMono NFP";
+}
+
+.update-check-widget .widget-container {
+    margin: 2px;
+    padding: 0px 8px;
+    border-radius: 4px;
+    transition: all var(--timing-medium);
+    cursor: pointer;
+}
+
+.update-check-widget .widget-container:hover {
+    background-color: var(--highlightMed);
+}
+
+.update-check-widget .widget-container:pressed {
+    background-color: var(--highlightHigh);
+}

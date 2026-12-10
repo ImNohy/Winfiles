@@ -1,0 +1,8 @@
+.volume-widget .label {
+    margin-left: 2px;
+    font-weight: 900;
+    font-family: "JetBrainsMono NFP";
+}
+.volume-widget .icon {
+    min-width: 16px;
+}

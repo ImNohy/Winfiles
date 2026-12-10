@@ -1,0 +1,382 @@
+:root {
+    --sort-button-size: 16px;
+    --delete-button-size: 16px;
+}
+
+.todo-widget {
+    margin-bottom: 6px;
+    box-shadow: 0 3px var(--pine);
+}
+
+.todo-widget .icon {
+    color: var(--foam);
+}
+
+.todo-widget .label {
+    font-weight: 900;
+    font-family: "JetBrainsMono NFP";
+}
+
+.todo-menu {
+    min-width: 400px;
+    max-width: 400px;
+    min-height: 500px;
+    max-height: 500px;
+
+    background-color: var(--surface);
+    border: 1px solid var(--highlightHigh);
+    border-radius: 8px;
+}
+
+.todo-menu .header {
+    margin-bottom: 8px;
+    padding: 16px 16px 0px;
+}
+
+.todo-menu .header .add-task-button {
+    padding: 4px 8px;
+    color: var(--highlightLow);
+    font-weight: 600;
+    font-size: 14px;
+    background-color: var(--rose);
+    border-radius: 4px;
+
+    transition: background-color var(--timing-medium);
+    cursor: pointer;
+}
+
+.todo-menu .header .add-task-button:hover {
+    background-color: var(--roseHover);
+}
+
+.todo-menu .header .add-task-button:pressed {
+    background-color: var(--rosePressed);
+}
+
+.todo-menu .header .tab-buttons {
+    font-size: 12px;
+}
+
+.todo-menu .header .tab-buttons.in-progress {
+    margin-right: 8px;
+}
+
+.todo-menu .header .tab-buttons.completed {
+    margin-right: 24px;
+}
+
+.todo-menu .header .tab-buttons.in-progress:checked,
+.todo-menu .header .tab-buttons.completed:checked {
+    color: var(--foam);
+}
+
+.todo-menu .header .tab-buttons.sort {
+    min-width: var(--sort-button-size);
+    max-width: var(--sort-button-size);
+    min-height: var(--sort-button-size);
+    max-height: var(--sort-button-size);
+
+    padding: 4px;
+    font-size: 14px;
+    font-family: "JetBrainsMono NFP";
+    border-radius: 4px;
+}
+
+.todo-menu .header .tab-buttons.sort:hover {
+    background-color: var(--highlightHigh);
+}
+
+.todo-menu .no-tasks {
+    margin-top: 16px;
+    font-weight: 400;
+    font-size: 18px;
+}
+
+.todo-menu .no-tasks-icon {
+    margin-top: 48px;
+    font-size: 64px;
+    font-family: "JetBrainsMono NFP";
+}
+
+.todo-menu .task-item {
+    margin: 4px 16px;
+    padding: 8px;
+    border-radius: 4px;
+}
+
+.todo-menu .task-item:hover {
+    background-color: var(--overlay);
+    border: 1px solid var(--highlightMed);
+}
+
+.todo-menu .task-item.drop-highlight,
+.todo-menu .task-item.drop-highlight:hover,
+.todo-menu .task-item.drop-highlight:focus {
+    background-color: var(--highlightMed);
+    border: 1px solid var(--iris);
+}
+
+.todo-menu .task-checkbox {
+    font-size: 16px;
+    font-family: "JetBrainsMono NFP";
+}
+
+.todo-menu .task-checkbox:checked {
+    color: var(--muted);
+}
+
+.todo-menu .task-item .title,
+.todo-menu .task-item .description,
+.todo-menu .task-info-row {
+    margin-left: 16px;
+    padding-left: 4px;
+    border-left: 2px solid var(--highlightHigh);
+}
+
+.todo-menu .task-item .title {
+    font-weight: 600;
+    font-size: 16px;
+}
+
+.todo-menu .task-item .description {
+    color: var(--subtle);
+    font-size: 14px;
+}
+
+.todo-menu .task-info-row {
+    padding-top: 12px;
+    padding-left: 8px;
+}
+
+.todo-menu .task-info-row .date-text,
+.todo-menu .task-info-row .category-text {
+    margin-left: 2px;
+    font-size: 12px;
+}
+
+.todo-menu .task-info-row .date-text {
+    margin-right: 24px;
+}
+
+.todo-menu .task-info-row .date-icon,
+.todo-menu .task-info-row .category-icon {
+    font-size: 14px;
+    font-family: "JetBrainsMono NFP";
+}
+
+.todo-menu .task-info-row .edit-task-button {
+    margin-right: 6px;
+    padding: 4px 12px;
+    color: var(--text);
+    font-weight: 600;
+    font-size: 12px;
+    background-color: var(--surface);
+    border: 1px solid var(--highlightMed);
+    border-radius: 4px;
+    transition: background-color var(--timing-medium);
+    cursor: pointer;
+}
+
+.todo-menu .task-info-row .edit-task-button:hover {
+    background-color: var(--highlightMed);
+}
+
+.todo-menu .task-info-row .edit-task-button:pressed {
+    background-color: var(--highlightHigh);
+    border: 1px solid var(--highlightHigh);
+}
+
+.todo-menu .task-info-row .delete-task-button {
+    min-width: var(--delete-button-size);
+    max-width: var(--delete-button-size);
+    min-height: var(--delete-button-size);
+    max-height: var(--delete-button-size);
+
+    padding: 4px;
+    color: var(--highlightLow);
+    font-size: 13px;
+    font-family: "JetBrainsMono NFP";
+    background-color: var(--love);
+    border-radius: 4px;
+
+    transition: background-color var(--timing-medium);
+    cursor: pointer;
+}
+
+.todo-menu .task-info-row .delete-task-button:hover {
+    background-color: var(--loveHover);
+}
+
+.todo-menu .task-info-row .delete-task-button:pressed {
+    background-color: var(--lovePressed);
+}
+
+.todo-menu .task-item.important .title,
+.todo-menu .task-item.important .description,
+.todo-menu .task-item.important .task-info-row,
+.todo-menu .task-item.urgent .title,
+.todo-menu .task-item.urgent .description,
+.todo-menu .task-item.urgent .task-info-row {
+    border-left-color: var(--love);
+}
+
+.todo-menu .task-item.important .category-text,
+.todo-menu .task-item.important .category-icon,
+.todo-menu .task-item.urgent .category-text,
+.todo-menu .task-item.urgent .category-icon {
+    color: var(--love);
+}
+
+.todo-menu .task-item.today .title,
+.todo-menu .task-item.today .description,
+.todo-menu .task-item.today .task-info-row {
+    border-left-color: var(--gold);
+}
+
+.todo-menu .task-item.today .category-text,
+.todo-menu .task-item.today .category-icon {
+    color: var(--gold);
+}
+
+.todo-menu .task-item.soon .title,
+.todo-menu .task-item.soon .description,
+.todo-menu .task-item.soon .task-info-row {
+    border-left-color: var(--foam);
+}
+
+.todo-menu .task-item.soon .category-text,
+.todo-menu .task-item.soon .category-icon {
+    color: var(--foam);
+}
+
+.todo-menu .task-item.completed .title,
+.todo-menu .task-item.completed .description,
+.todo-menu .task-item.completed .task-info-row,
+.todo-menu .task-item.completed .task-info-row .date-text,
+.todo-menu .task-item.completed .task-info-row .category-text,
+.todo-menu .task-item.completed .task-info-row .date-icon,
+.todo-menu .task-item.completed .task-info-row .category-icon {
+    color: var(--muted);
+}
+
+.todo-menu .task-item.completed .title,
+.todo-menu .task-item.completed .description {
+    text-decoration: line-through;
+}
+
+.todo-menu .task-item.completed .title,
+.todo-menu .task-item.completed .description,
+.todo-menu .task-item.completed .task-info-row {
+    border-left-color: var(--highlightMed);
+}
+
+.todo-menu .app-dialog {
+    background-color: var(--base);
+}
+
+.todo-menu .app-dialog .title-field,
+.todo-menu .app-dialog .desc-field {
+    min-height: 32px;
+    margin: 12px 0px 4px;
+    padding: 0px 8px;
+    font-weight: 600;
+    font-size: 14px;
+    background-color: var(--surface);
+    border-radius: 4px;
+}
+
+.todo-menu .app-dialog .desc-field {
+    max-height: 100px;
+}
+
+.todo-menu .app-dialog .title-field:focus,
+.todo-menu .app-dialog .desc-field:focus {
+    border: 1px solid var(--foam);
+}
+
+.todo-menu .app-dialog .category-button {
+    padding: 4px 8px;
+    color: var(--subtle);
+    font-weight: 600;
+    font-size: 14px;
+    border-bottom-width: 2px;
+    border-bottom-style: solid;
+    border-bottom-color: var(--overlay);
+    transition:
+        color var(--timing-medium),
+        border var(--timing-medium);
+    cursor: pointer;
+}
+
+.todo-menu .app-dialog .category-button:hover,
+.todo-menu .app-dialog .category-button:checked {
+    color: var(--text);
+    border-bottom-color: var(--iris);
+}
+
+.todo-menu .app-dialog .category-button.important:hover,
+.todo-menu .app-dialog .category-button.important:checked,
+.todo-menu .app-dialog .category-button.urgent:hover,
+.todo-menu .app-dialog .category-button.urgent:checked {
+    color: var(--love);
+    border-bottom-color: var(--love);
+}
+
+.todo-menu .app-dialog .category-button.today:hover,
+.todo-menu .app-dialog .category-button.today:checked {
+    color: var(--gold);
+    border-bottom-color: var(--gold);
+}
+
+.todo-menu .app-dialog .category-button.soon:hover,
+.todo-menu .app-dialog .category-button.soon:checked {
+    color: var(--foam);
+    border-bottom-color: var(--foam);
+}
+
+.todo-menu .app-dialog .buttons-container {
+    padding: 20px;
+    background-color: var(--surface);
+    border-top: 1px solid var(--highlightMed);
+}
+
+.todo-menu .app-dialog .buttons-container .button {
+    padding: 4px;
+    font-weight: 600;
+    font-size: 14px;
+    border-radius: 4px;
+
+    transition: background-color var(--timing-medium);
+    cursor: pointer;
+}
+
+.todo-menu .app-dialog .button.add {
+    color: var(--highlightLow);
+    background-color: var(--rose);
+}
+
+.todo-menu .app-dialog .button.add:hover {
+    background-color: var(--roseHover);
+}
+
+.todo-menu .app-dialog .button.add:pressed {
+    background-color: var(--rosePressed);
+}
+
+.todo-menu .app-dialog .button.cancel {
+    background-color: var(--overlay);
+    border: 1px solid var(--highlightMed);
+}
+
+.todo-menu .app-dialog .button.cancel:hover {
+    background-color: var(--highlightMed);
+}
+
+.todo-menu .app-dialog .button.cancel:pressed {
+    background-color: var(--highlightHigh);
+    border: 1px solid var(--highlightHigh);
+}
+
+.todo-menu .context-menu::item {
+    padding-left: 0px;
+}

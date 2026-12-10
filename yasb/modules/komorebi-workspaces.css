@@ -1,0 +1,41 @@
+.komorebi-workspaces  {
+    padding: 0;
+}
+
+.komorebi-workspaces .ws-btn {
+    padding: 0px 12px;
+    border-top-width: 2px;
+    border-top-style: solid;
+    border-top-color: var(--muted);
+
+    transition: all var(--timing-medium);
+    cursor: pointer;
+}
+
+.komorebi-workspaces .ws-btn .icon {
+    padding: 0 4px;
+}
+
+.komorebi-workspaces .ws-btn .label {
+    padding: 0 8px;
+    color: var(--muted);
+    font-weight: 900;
+    font-family: "JetBrainsMono NFP";
+}
+
+.komorebi-workspaces .ws-btn:hover {
+    border-top-color: var(--subtle);
+}
+
+.komorebi-workspaces .ws-btn .label:hover {
+    color: var(--subtle);
+}
+
+.komorebi-workspaces .ws-btn.active,
+.komorebi-workspaces .ws-btn.active:hover {
+    border-top-color: var(--text);
+}
+
+.komorebi-workspaces .ws-btn.active .label {
+    color: var(--text);
+}

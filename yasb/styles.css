@@ -1,0 +1,99 @@
+:root {
+    --base: #191724;
+    --surface: #1f1d2e;
+    --overlay: #26233a;
+
+    --muted: #6e6a86;
+    --subtle: #908caa;
+    --text: #e0def4;
+
+    --love: #eb6f92;
+    --loveHover: #d95d80;
+    --lovePressed: #c5496c;
+
+    --rose: #ebbcba;
+    --roseHover: #d9aaa8;
+    --rosePressed: #c59694;
+
+    --gold: #f6c177;
+    --pine: #31748f;
+    --foam: #9ccfd8;
+    --iris: #c4a7e7;
+
+    --highlightLow: #21202e;
+    --highlightMed: #403d52;
+    --highlightHigh: #524f67;
+
+    --timing-medium: 150ms;
+}
+
+* {
+    color: var(--text);
+    font-size: 12px;
+    font-family: "Segoe UI";
+    border: none;
+    outline: none;
+}
+
+.icon {
+    font-family: "JetBrainsMono NFP";
+}
+
+.yasb-bar {
+    background-color: var(--base);
+}
+
+.widget {
+    margin: 0px 6px;
+    padding: 0px 4px;
+}
+
+@import "general/context.css";
+@import "general/tooltip.css";
+
+@import "modules/clock.css";
+@import "modules/komorebi-workspaces.css";
+@import "modules/language.css";
+@import "modules/power-menu.css";
+@import "modules/quick-launch.css";
+@import "modules/systray.css";
+@import "modules/todo.css";
+@import "modules/update-check.css";
+@import "modules/volume.css";
+@import "modules/vscode.css";
+@import "modules/whkd.css";
+
+.volume-widget,
+.language-widget {
+    margin: 0 8px;
+    padding: 0;
+}
+
+.language-widget {
+    margin-right: 2px;
+}
+
+.notification-widget {
+    padding: 0;
+}
+
+.systeminfo-grouper {
+    padding: 0;
+    border-top: 2px solid var(--gold);
+}
+
+.notification-widget .widget-container {
+    margin: 2px 0;
+    padding: 0 8px;
+    border-radius: 4px;
+    transition: all var(--timing-medium);
+    cursor: pointer;
+}
+
+.notification-widget .widget-container:hover {
+    background-color: var(--highlightMed);
+}
+
+.notification-widget .widget-container:pressed {
+    background-color: var(--highlightHigh);
+}

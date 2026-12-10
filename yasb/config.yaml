@@ -1,0 +1,258 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/amnweb/yasb/main/schema.json
+
+watch_stylesheet: false
+watch_config: false
+debug: false
+update_check: false
+show_systray: false
+
+tooltip:
+  offset: 4
+  blur_effect:
+    enabled: false
+
+bars:
+  primary-bar:
+    enabled: true
+    screens: ["*"]
+    class_name: yasb-bar
+
+    alignment:
+      position: top
+      align: center
+
+    blur_effect:
+      enabled: true
+
+    window_flags:
+      always_on_top: false
+      windows_app_bar: true
+      hide_on_fullscreen: false
+      hide_on_maximized: false
+      auto_hide: false
+
+    dimensions:
+      width: 100%
+      height: 28
+
+    padding:
+      top: 0
+      left: 0
+      bottom: 0
+      right: 0
+
+    animation:
+      enabled: false
+
+    widgets:
+      left:
+        - power_menu
+        - komorebi_workspaces
+        - quick_launch
+      center:
+        - clock
+      right:
+        - update_check
+        - systray
+        - systeminfo-grouper
+
+widgets:
+  komorebi_workspaces:
+    type: komorebi.workspaces.WorkspaceWidget
+    options:
+      label_offline: Komorebi Off
+      hide_empty_workspaces: true
+
+      app_icons:
+        enabled_populated: false
+        enabled_active: true
+        size: 16
+        max_icons: 100
+        hide_label: true
+        hide_duplicates: false
+        hide_floating: false
+
+
+  update_check:
+    type: "yasb.update_check.UpdateCheckWidget"
+    options:
+      scoop_update:
+        enabled: true
+        label: "<span></span>{count}"
+        interval: 1440
+
+  clock:
+    type: yasb.clock.ClockWidget
+    options:
+      locale: en-AU
+      update_interval: 5000
+      label: "{%H:%M}"
+      tooltip: false
+
+      calendar:
+        blur: false
+        alignment: center
+        extended: false
+        show_years: false
+        show_holidays: true
+        show_week_numbers: false
+        holiday_color: "#eb6f92"
+
+      callbacks:
+        on_left: toggle_calendar
+        on_middle: do_nothing
+        on_right: do_nothing
+
+  systray:
+    type: yasb.systray.SystrayWidget
+    options:
+      class_name: systray
+
+      label_collapsed: 
+      label_expanded: 
+      label_position: left
+
+      icon_size: 14
+      pin_click_modifier: ctrl
+      show_unpinned: false
+      show_unpinned_button: true
+      show_in_popup: false
+
+      show_battery: false
+      show_volume: false
+      show_network: true
+
+      tooltip: false
+      use_hook: true
+
+  volume:
+    type: yasb.volume.VolumeWidget
+    options:
+      label: "<span>{icon}</span>{level}"
+      tooltip: false
+
+      mute_text: "0%"
+      icons:
+        "muted": 
+        "10": 
+        "30": 
+        "60": 
+        "100": 
+
+      callbacks:
+        on_left: do_nothing
+        on_middle: do_nothing
+        on_right: do_nothing
+
+  language:
+    type: "yasb.language.LanguageWidget"
+    options:
+      label: "{lang[country_code]}"
+      update_interval: 1
+
+      callbacks:
+        on_left: do_nothing
+        on_middle: do_nothing
+        on_right: do_nothing
+
+  notifications:
+    type: yasb.notifications.NotificationsWidget
+    options:
+      label: "<span>{icon}</span>"
+      icons:
+        new: 󰜋
+        default: 󰜌
+
+      tooltip: false
+
+      callbacks:
+        on_left: toggle_notification
+        on_right: do_nothing
+        on_middle: do_nothing
+
+  systeminfo-grouper:
+    type: "yasb.grouper.GrouperWidget"
+    options:
+      class_name: "systeminfo-grouper"
+
+      widgets: ["volume", "language", "notifications"]
+
+      collapse_options:
+        enabled: false
+
+  quick_launch:
+    type: yasb.quick_launch.QuickLaunchWidget
+    options:
+      label: ""
+      search_placeholder: Search...
+      remember_last_query: false
+      max_results: 30
+      show_icons: true
+      icon_size: 32
+
+      popup:
+        width: 720
+        height: 480
+        blur: false
+
+      providers:
+        apps:
+          enabled: true
+          prefix: "*"
+          priority: 0
+          show_recent: true
+          show_description: false
+
+        calculator:
+          enabled: true
+          prefix: "*"
+          priority: 1
+
+        clipboard_history:
+          enabled: true
+          prefix: "cb"
+          priority: 0
+          max_items: 1000
+          show_preview: true
+
+        color:
+          enabled: true
+          prefix: "c:"
+          priority: 0
+
+        settings:
+          enabled: true
+          prefix: "@"
+          priority: 0
+
+        vscode:
+          enabled: true
+          prefix: vs
+          priority: 0
+          state_storage_path: "C:/Users/Nohy/scoop/persist/vscode/data/shared-data/sharedStorage/state.vscdb"
+
+      keybindings:
+        - keys: alt+f
+          action: toggle_quick_launch
+          screen: primary
+
+  power_menu:
+    type: "yasb.power_menu.PowerMenuWidget"
+    options:
+      label: "<span></span>"
+      uptime: true
+      show_user: false
+      blur: false
+      blur_background: false
+      animation_duration: 75
+      button_row: 1
+      menu_style: fullscreen
+
+      buttons:
+        restart: [" Restart", ""]
+        shutdown: [" Shut Down", ""]
+        cancel: ["󰜺 Cancel", ""]
+
+      keybindings:
+        - keys: "alt+backspace"
+          action: "toggle_power_menu"
