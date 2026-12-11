@@ -1,0 +1,91 @@
+"$schema" = "https://raw.githubusercontent.com/JanDeDobbeleer/oh-my-posh/main/themes/schema.json"
+version = 4
+final_space = true
+
+console_title_template = "{{ .Shell }} in {{ .Folder }}"
+
+[palette]
+path_primary = "#eb6f92"
+path_secondary = "#ebbcba"
+
+prompt_primary = "#00C7FC"
+prompt_secondary = "#e0def4"
+prompt_transient = "#e0def4"
+
+status_error = "#FF70A6"
+status_success = "#00C7FC"
+
+git_bg = "#F3AE35"
+git_fg = "#262B44"
+
+time_fg = "#F3AE35"
+
+[[blocks]]
+type = "prompt"
+alignment = "left"
+newline = true
+
+[[blocks.segments]]
+type = "path"
+style = "diamond"
+leading_diamond = "<p:path_primary>  </>"
+template = '{{ if eq .PWD "~" }}   home {{ else }}   {{ .Path }} {{ end }}'
+foreground = "p:path_secondary"
+
+[blocks.segments.options]
+folder_separator_icon = " / "
+home_icon = "home"
+style = "full"
+
+[[blocks]]
+type = "prompt"
+alignment = "right"
+
+[[blocks.segments]]
+type = "git"
+style = "diamond"
+leading_diamond = ""
+trailing_diamond = "  "
+template = " {{ .HEAD }} "
+foreground = "p:git_fg"
+background = "p:git_bg"
+
+[blocks.segments.options]
+branch_template = "{{ trunc 50 .Branch }}"
+
+[[blocks]]
+type = "prompt"
+alignment = "left"
+newline = true
+
+[[blocks.segments]]
+type = "text"
+style = "plain"
+template = "  "
+foreground_templates = [
+    "{{ if gt .Code 0 }}p:status_error{{ end }}",
+    "{{ if eq .Code 0 }}p:status_success{{ end }}",
+]
+
+[secondary_prompt]
+template = "  "
+foreground = "p:prompt_secondary"
+background = "transparent"
+
+[[blocks]]
+type = "rprompt"
+overflow = "hidden"
+
+[[blocks.segments]]
+type = "executiontime"
+style = "plain"
+template = "{{ .FormattedMs }}  "
+foreground = "p:time_fg"
+background = "transparent"
+
+[blocks.segments.properties]
+threshold = 5000
+
+[transient_prompt]
+template = " "
+foreground = "p:prompt_transient"
