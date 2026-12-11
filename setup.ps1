@@ -44,4 +44,9 @@ Link-Item "$Config\git\config" "$Repo\git\config"
 
 # Scoop
 New-Item -ItemType Directory -Force -Path "$Config\scoop" | Out-Null
-Link-Item "$Config\scoop" "$Repo\.config\scoop"
+Link-Item "$Config\scoop" "$Repo\scoop"
+
+# PowerShell 7
+$PwshPersist = "$HOME\scoop\persist\pwsh"
+New-Item -ItemType Directory -Force -Path $PwshPersist | Out-Null
+Link-Item "$PwshPersist\Microsoft.PowerShell_profile.ps1" "$Repo\pwsh\Microsoft.PowerShell_profile.ps1"
