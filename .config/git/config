@@ -1,0 +1,10 @@
+[color]
+	ui = auto
+[push]
+	autoSetupRemote = true
+[core]
+	eol = lf
+	autocrlf = input
+[user]
+	email = nohy@duck.com
+	name = ImNohy

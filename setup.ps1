@@ -37,3 +37,7 @@ Link-Item "$Config\yasb\modules" "$Repo\yasb\modules"
 # Oh My Posh
 New-Item -ItemType Directory -Force -Path "$Config\ohmyposh" | Out-Null
 Link-Item "$Config\ohmyposh\config.toml" "$Repo\ohmyposh\config.toml"
+
+# Git
+New-Item -ItemType Directory -Force -Path "$Config\git" | Out-Null
+Link-Item "$Config\git\config" "$Repo\git\config"
