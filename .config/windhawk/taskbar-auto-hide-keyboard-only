@@ -1,0 +1,7 @@
+mode: never
+showTemporarilyHotkey: ''
+toggleAlwaysShowHotkey: ''
+toggleAlwaysShowMouseEvent: disabled
+showTemporarilyDurationMs: 1000
+winKeyAction: defaultWindowsBehavior
+oldTaskbarOnWin11: 0
