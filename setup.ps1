@@ -44,4 +44,4 @@ Link-Item "$Config\git\config" "$Repo\git\config"
 
 # Scoop
 New-Item -ItemType Directory -Force -Path "$Config\scoop" | Out-Null
-Link-Item "$Config\scoop\config.json" "$Repo\scoop\config.json"
+Link-Item "$Config\scoop" "$Repo\.config\scoop"
