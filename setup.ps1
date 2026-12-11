@@ -1,4 +1,4 @@
-$Repo = $PSScriptRoot
+$Repo = "$PSScriptRoot\.config"
 $Config = "$HOME\.config"
 
 function Link-Item ($LinkPath, $TargetPath) {
@@ -27,9 +27,13 @@ New-Item -ItemType Directory -Force -Path "$Config\komorebi" | Out-Null
 Link-Item "$Config\komorebi\applications.json" "$Repo\komorebi\applications.json"
 Link-Item "$Config\komorebi\komorebi.json" "$Repo\komorebi\komorebi.json"
 
-# yasb (files + CSS subfolders)
+# yasb + CSS subfolders
 New-Item -ItemType Directory -Force -Path "$Config\yasb" | Out-Null
 Link-Item "$Config\yasb\config.yaml" "$Repo\yasb\config.yaml"
 Link-Item "$Config\yasb\styles.css" "$Repo\yasb\styles.css"
 Link-Item "$Config\yasb\general" "$Repo\yasb\general"
 Link-Item "$Config\yasb\modules" "$Repo\yasb\modules"
+
+# Oh My Posh
+New-Item -ItemType Directory -Force -Path "$Config\ohmyposh" | Out-Null
+Link-Item "$Config\ohmyposh\config.toml" "$Repo\ohmyposh\config.toml"
