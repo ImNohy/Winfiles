@@ -1,5 +1,6 @@
 $Repo = "$PSScriptRoot\.config"
 $Config = "$HOME\.config"
+$ScoopPersist = "$HOME\scoop\persist"
 
 function Link-Item ($LinkPath, $TargetPath) {
     if (-not (Test-Path $TargetPath)) {
@@ -47,6 +48,10 @@ New-Item -ItemType Directory -Force -Path "$Config\scoop" | Out-Null
 Link-Item "$Config\scoop" "$Repo\scoop"
 
 # PowerShell 7
-$PwshPersist = "$HOME\scoop\persist\pwsh"
+$PwshPersist = "$ScoopPersist\pwsh"
 New-Item -ItemType Directory -Force -Path $PwshPersist | Out-Null
 Link-Item "$PwshPersist\Microsoft.PowerShell_profile.ps1" "$Repo\pwsh\Microsoft.PowerShell_profile.ps1"
+
+# VSCode Profile
+New-Item -ItemType Directory -Force -Path "$Config\vscode" | Out-Null
+Link-Item "$Config\vscode\Nohy.code-profile" "$Repo\vscode\Nohy.code-profile"
