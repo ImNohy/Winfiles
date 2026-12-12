@@ -4,12 +4,30 @@
 }
 
 .todo-widget {
-    margin-bottom: 6px;
-    box-shadow: 0 3px var(--pine);
+    border-top: 2px solid var(--pine);
+}
+
+.todo-widget .widget-container {
+    margin: 2px;
+    padding: 0px 8px;
+    background-color: transparent;
+    border-radius: 4px;
+    transition: all var(--timing-medium);
+    cursor: pointer;
+}
+
+.todo-widget .widget-container:hover {
+    background-color: var(--highlightMed);
+}
+
+.todo-widget .widget-container:pressed {
+    background-color: var(--highlightHigh);
 }
 
 .todo-widget .icon {
+    margin-bottom: 2px;
     color: var(--foam);
+    font-size: 14px;
 }
 
 .todo-widget .label {
@@ -25,7 +43,7 @@
 
     background-color: var(--surface);
     border: 1px solid var(--highlightHigh);
-    border-radius: 8px;
+    border-radius: 4px;
 }
 
 .todo-menu .header {
@@ -197,6 +215,7 @@
     font-size: 13px;
     font-family: "JetBrainsMono NFP";
     background-color: var(--love);
+    border: 1px solid var(--love);
     border-radius: 4px;
 
     transition: background-color var(--timing-medium);
@@ -205,10 +224,12 @@
 
 .todo-menu .task-info-row .delete-task-button:hover {
     background-color: var(--loveHover);
+    border-color: var(--loveHover);
 }
 
 .todo-menu .task-info-row .delete-task-button:pressed {
-    background-color: var(--lovePressed);
+    background-color: var(--loveHover);
+    border-color: var(--loveHover);
 }
 
 .todo-menu .task-item.important .title,
@@ -353,14 +374,17 @@
 .todo-menu .app-dialog .button.add {
     color: var(--highlightLow);
     background-color: var(--rose);
+    border: 1px solid var(--rose);
 }
 
 .todo-menu .app-dialog .button.add:hover {
     background-color: var(--roseHover);
+    border-color: var(--roseHover);
 }
 
 .todo-menu .app-dialog .button.add:pressed {
     background-color: var(--rosePressed);
+    border-color: var(--rosePressed);
 }
 
 .todo-menu .app-dialog .button.cancel {

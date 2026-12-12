@@ -1,0 +1,34 @@
+.volume-widget,
+.language-widget {
+    margin: 0 8px;
+    padding: 0;
+}
+
+.language-widget {
+    margin-right: 2px;
+}
+
+.notification-widget {
+    padding: 0;
+}
+
+.systeminfo-grouper {
+    padding: 0;
+    border-top: 2px solid var(--gold);
+}
+
+.notification-widget .widget-container {
+    margin: 2px 0;
+    padding: 0 8px;
+    border-radius: 4px;
+    transition: all var(--timing-medium);
+    cursor: pointer;
+}
+
+.notification-widget .widget-container:hover {
+    background-color: var(--highlightMed);
+}
+
+.notification-widget .widget-container:pressed {
+    background-color: var(--highlightHigh);
+}

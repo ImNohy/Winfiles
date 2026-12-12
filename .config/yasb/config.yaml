@@ -1,6 +1,6 @@
 # yaml-language-server: $schema=https://raw.githubusercontent.com/amnweb/yasb/main/schema.json
 
-watch_stylesheet: false
+watch_stylesheet: true
 watch_config: false
 debug: false
 update_check: false
@@ -256,3 +256,69 @@ widgets:
       keybindings:
         - keys: "alt+backspace"
           action: "toggle_power_menu"
+
+# --- Unused widgets ------------------------------------
+  # whkd:
+  #   type: "yasb.whkd.WhkdWidget"
+  #   options:
+  #     label: "<span></span>"
+  #     special_keys:
+  #       - key: "win"
+  #         key_replace: 
+  #       - key: "ctrl"
+  #         key_replace: "Ctrl"
+  #       - key: "alt"
+  #         key_replace: "Alt"
+  #       - key: "shift"
+  #         key_replace: "Shift"
+  #       - key: "left"
+  #         key_replace: 
+  #       - key: "right"
+  #         key_replace: 
+  #       - key: "up"
+  #         key_replace: 
+  #       - key: "down"
+  #         key_replace: 
+  #       - key: "oem_1"
+  #         key_replace: ;
+  #       - key: "oem_4"
+  #         key_replace: "["
+  #       - key: "oem_6"
+  #         key_replace: "]"
+ 
+  # todo:
+  #   type: "yasb.todo.TodoWidget"
+  #   options:
+  #     label: "<span></span> Tasks: {count}"
+
+  #     menu:
+  #       blur: false
+  #       alignment: center
+
+  #     icons:
+  #       add: New Task
+  #       edit: Edit
+  #       delete: 
+  #       date: 
+  #       category: 
+  #       checked: 
+  #       unchecked: 
+  #       sort: 
+  #       no_tasks: 
+
+  #     categories:
+  #       default:
+  #         label: General
+  #       soon:
+  #         label: Complete soon
+  #       today:
+  #         label: End of day
+  #       urgent:
+  #         label: Urgent
+  #       important:
+  #         label: Important
+
+  #     callbacks:
+  #       on_left: toggle_menu
+  #       on_middle: do_nothing
+  #       on_right: do_nothing

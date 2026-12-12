@@ -1,6 +1,33 @@
+.whkd-widget {
+    border-top: 2px solid var(--subtle);
+}
+
+.whkd-widget .widget-container {
+    margin: 2px;
+    padding: 0px 8px;
+    background-color: transparent;
+    border-radius: 4px;
+    transition: all var(--timing-medium);
+    cursor: pointer;
+}
+
+.whkd-widget .widget-container:hover {
+    background-color: var(--highlightMed);
+}
+
+.whkd-widget .widget-container:pressed {
+    background-color: var(--highlightHigh);
+}
+
+.whkd-widget .icon {
+    margin-bottom: 2px;
+    font-size: 14px;
+}
+
 .whkd-popup {
     background-color: var(--base);
 }
+
 
 .whkd-popup .edit-config-button {
     padding: 4px;
