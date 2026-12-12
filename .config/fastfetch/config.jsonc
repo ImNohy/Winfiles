@@ -1,0 +1,94 @@
+{
+    "$schema": "https://github.com/fastfetch-cli/fastfetch/raw/dev/doc/json_schema.json",
+    "logo": {
+        "source": "Windows",
+        "padding": {
+            "top": 0,
+            "left": 0,
+            "right": 6
+        },
+    },
+    "display": {
+        "brightColor": true,
+        "separator": "  ",
+        "key": {
+            "paddingLeft": 4
+        }
+    },
+    "modules": [
+        {
+            "type": "custom",
+            "format": "╭─────────────────────────────────────╮",
+            "outputColor": "bright_black",
+        },
+        {
+            "type": "chassis",
+            "format": "{vendor} {type}",
+            "key": "",
+            "keyColor": "cyan",
+        },
+        {
+            "type": "os",
+            "format": "{id}",
+            "key": "",
+            "keyColor": "cyan",
+        },
+        {
+            "type": "wm",
+            "format": "{plugin-name}",
+            "key": "",
+            "keyColor": "cyan",
+        },
+        {
+            "type": "packages",
+            "format": "{scoop-user}",
+            "key": "",
+            "keyColor": "cyan",
+        },
+        {
+            "type": "custom",
+            "format": "                 ─────                 ",
+            "outputColor": "bright_black",
+        },
+        {
+            "type": "shell",
+            "format": "{pretty-name}",
+            "key": "",
+            "keyColor": "magenta",
+        },
+        {
+            "type": "terminal",
+            "format": "{pretty-name}",
+            "key": "",
+            "keyColor": "magenta",
+        },
+        {
+            "type": "custom",
+            "format": "                 ─────                 ",
+            "outputColor": "bright_black",
+        },
+        {
+            "type": "datetime",
+            "format": "{hour}:{minute-pretty}, {weekday} {month-name} {day-in-month}",
+            "key": "",
+            "keyColor": "yellow",
+        },
+        {
+            "type": "uptime",
+            "format": "{formatted}",
+            "key": "",
+            "keyColor": "yellow",
+        },
+        {
+            "type": "custom",
+            "format": "╰──────────────────┬──────────────────╯",
+            "outputColor": "bright_black",
+        },
+        {
+            "type": "colors",
+            "symbol": "diamond",
+            "paddingLeft": 12
+        },
+    ]
+}
+// ╭ ─ ╮ │ ╰ ╯ ├ ┤ ┬ ┴

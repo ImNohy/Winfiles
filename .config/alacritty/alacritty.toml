@@ -13,19 +13,19 @@ size = 10.5
 offset = { x = 1, y = 2 }
 
 [font.normal]
-family = "JetBrainsMono Nerd Font"
+family = "JetBrainsMono NFP"
 style = "Bold"
 
 [font.bold]
-family = "JetBrainsMono Nerd Font"
+family = "JetBrainsMono NFP"
 style = "Bold"
 
 [font.italic]
-family = "JetBrainsMono Nerd Font"
+family = "JetBrainsMono NFP"
 style = "Italic"
 
 [font.bold_italic]
-family = "JetBrainsMono Nerd Font"
+family = "JetBrainsMono NFP"
 style = "Bold Italic"
 
 [selection]

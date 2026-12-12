@@ -40,6 +40,10 @@ New-Item -ItemType Directory -Force -Path "$Config\alacritty" | Out-Null
 Link-Item "$env:APPDATA\alacritty\alacritty.toml" "$Repo\alacritty\alacritty.toml"
 Link-Item "$env:APPDATA\alacritty\rose-pine.toml" "$Repo\alacritty\rose-pine.toml"
 
+# Fastfetch
+New-Item -ItemType Directory -Force -Path "$Config\fastfetch" | Out-Null
+Link-Item "$Config\fastfetch\config.jsonc" "$Repo\fastfetch\config.jsonc"
+
 # Oh My Posh
 New-Item -ItemType Directory -Force -Path "$Config\ohmyposh" | Out-Null
 Link-Item "$Config\ohmyposh\config.toml" "$Repo\ohmyposh\config.toml"
