@@ -35,6 +35,11 @@ Link-Item "$Config\yasb\styles.css" "$Repo\yasb\styles.css"
 Link-Item "$Config\yasb\general" "$Repo\yasb\general"
 Link-Item "$Config\yasb\modules" "$Repo\yasb\modules"
 
+# Alacritty
+New-Item -ItemType Directory -Force -Path "$Config\alacritty" | Out-Null
+Link-Item "$env:APPDATA\alacritty\alacritty.toml" "$Repo\alacritty\alacritty.toml"
+Link-Item "$env:APPDATA\alacritty\rose-pine.toml" "$Repo\alacritty\rose-pine.toml"
+
 # Oh My Posh
 New-Item -ItemType Directory -Force -Path "$Config\ohmyposh" | Out-Null
 Link-Item "$Config\ohmyposh\config.toml" "$Repo\ohmyposh\config.toml"
@@ -54,4 +59,4 @@ Link-Item "$PwshPersist\Microsoft.PowerShell_profile.ps1" "$Repo\pwsh\Microsoft.
 
 # VSCode Profile
 New-Item -ItemType Directory -Force -Path "$Config\vscode" | Out-Null
-Link-Item "$Config\vscode\Nohy.code-profile" "$Repo\vscode\Nohy.code-profile"
+Link-Item "$Config\vscode\Default.code-profile" "$Repo\vscode\Default.code-profile"
