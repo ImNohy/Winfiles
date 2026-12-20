@@ -4,21 +4,21 @@
 
 <br>
 
-# [Winfiles](#) [<img src="Nohy.svg" height="32" align="right" />](#)
+# [Winfiles](#) [<img src="https://raw.githubusercontent.com/ImNohy/Winfiles/assets/logos/nohy.svg" height="32" align="right" />](#)
 A showcase of my Windows 10 setup. Feel free to reuse config files for your own setup.
 
 <table>
-    <tr>
-        <td align="center">
-        <img src="./desktop.png" /><br>
-        <p><sub><b>Windows Desktop</b></sub></p>
-        </td>
-    </tr>
+  <tr>
+    <td align="center">
+      <img src="https://raw.githubusercontent.com/ImNohy/Winfiles/assets/setup/desktop.png" /><br>
+      <p><sub><b>Windows Desktop</b></sub></p>
+    </td>
+  </tr>
 </table>
 
 <br>
 
-## [YASB](https://github.com/amnweb/yasb) [<img src="YASB.svg" height="26" align="right" />](https://github.com/amnweb/yasb)
+## [YASB](https://github.com/amnweb/yasb) [<img src="https://raw.githubusercontent.com/ImNohy/Winfiles/assets/logos/yasb.svg" height="26" align="right" />](https://github.com/amnweb/yasb)
 Yet Another Status Bar &mdash; status bar for Windows, with support for many widgets.
 
 <details>
@@ -27,43 +27,43 @@ Yet Another Status Bar &mdash; status bar for Windows, with support for many wid
   <table>
     <tr>
       <td colspan="2" align="center">
-        <img src="./bar.png" /><br>
+        <img src="https://raw.githubusercontent.com/ImNohy/Winfiles/assets/setup/yasb/bar.png" /><br>
         <p><sub><b>Status Bar</b></sub></p>
       </td>
     </tr>
     <tr>
       <td colspan="2" align="center">
-        <img src="./power-menu-full.png" /><br>
+        <img src="https://raw.githubusercontent.com/ImNohy/Winfiles/assets/setup/yasb/power-menu.png" /><br>
         <p><sub><b>Power Menu</b></sub></p>
       </td>
     </tr>
     <tr>
       <td align="center" width="50%">
-        <img src="./quick-search.png" /><br>
+        <img src="https://raw.githubusercontent.com/ImNohy/Winfiles/assets/setup/yasb/quick-search.png" /><br>
         <p><sub><b>Quick Search</b></sub></p>
       </td>
       <td align="center" width="50%">
-        <img src="./todo.png" /><br>
+        <img src="https://raw.githubusercontent.com/ImNohy/Winfiles/assets/setup/yasb/todo.png" /><br>
         <p><sub><b>Todo List</b></sub></p>
       </td>
     </tr>
     <tr>
       <td align="center" width="50%">
-        <img src="./whkd.png" /><br>
+        <img src="https://raw.githubusercontent.com/ImNohy/Winfiles/assets/setup/yasb/whkd.png" /><br>
         <p><sub><b>WHKD Keybinds</b></sub></p>
       </td>
       <td align="center" width="50%">
-        <img src="./context-menu.png" /><br>
+        <img src="https://raw.githubusercontent.com/ImNohy/Winfiles/assets/setup/yasb/context-menu.png" /><br>
         <p><sub><b>Context Menu</b></sub></p>
       </td>
     </tr>
     <tr>
       <td align="center" width="50%">
-        <img src="./calendar.png" /><br>
+        <img src="https://raw.githubusercontent.com/ImNohy/Winfiles/assets/setup/yasb/calendar.png" /><br>
         <p><sub><b>Calendar</b></sub></p>
       </td>
       <td align="center" width="50%">
-        <img src="./update.png" /><br>
+        <img src="https://raw.githubusercontent.com/ImNohy/Winfiles/assets/setup/yasb/update.png" /><br>
         <p><sub><b>Update Check Tooltip</b></sub></p>
       </td>
     </tr>
@@ -74,9 +74,9 @@ Yet Another Status Bar &mdash; status bar for Windows, with support for many wid
 
 ## Terminal & Shell
 <div align="right">
-  <a href="https://github.com/alacritty/alacritty"><img src="Alacritty.svg" height="26" /></a>&emsp;
-  <a href="https://github.com/JanDeDobbeleer/oh-my-posh"><img src="OhMyPosh.svg" height="26" /></a>&emsp;
-  <a href="https://github.com/fastfetch-cli/fastfetch"><img src="Fastfetch.svg" height="26" /></a>
+  <a href="https://github.com/alacritty/alacritty"><img src="https://raw.githubusercontent.com/ImNohy/Winfiles/assets/logos/alacritty.svg" height="26" /></a>&emsp;
+  <a href="https://github.com/JanDeDobbeleer/oh-my-posh"><img src="https://raw.githubusercontent.com/ImNohy/Winfiles/assets/logos/ohmyposh.svg" height="26" /></a>&emsp;
+  <a href="https://github.com/fastfetch-cli/fastfetch"><img src="https://raw.githubusercontent.com/ImNohy/Winfiles/assets/logos/fastfetch.svg" height="26" /></a>
 </div>
 
 [Alacritty](https://github.com/alacritty/alacritty) as the terminal emulator, styled with [Oh My Posh](https://github.com/JanDeDobbeleer/oh-my-posh) prompt and [Fastfetch](https://github.com/fastfetch-cli/fastfetch) system info.
@@ -84,13 +84,13 @@ Yet Another Status Bar &mdash; status bar for Windows, with support for many wid
 <table>
   <tr>
     <td align="center">
-      <img src="./terminal.png" /><br>
+      <img src="https://raw.githubusercontent.com/ImNohy/Winfiles/assets/setup/terminal-shell/terminal.png" /><br>
       <p><sub><b>Oh My Posh</b> &mdash; custom prompt with git status & execution timer</sub></p>
     </td>
   </tr>
   <tr>
     <td align="center">
-      <img src="./fastfetch.png" /><br>
+      <img src="https://raw.githubusercontent.com/ImNohy/Winfiles/assets/setup/terminal-shell/fastfetch.png" /><br>
       <p><sub><b>Fastfetch</b> &mdash; Rosé Pine layout & Windows ASCII logo</sub></p>
     </td>
   </tr>
@@ -98,13 +98,13 @@ Yet Another Status Bar &mdash; status bar for Windows, with support for many wid
 
 <br>
 
-## [Komorebi](https://github.com/LGUG2Z/komorebi) [<img src="Komorebi.svg" height="26" align="right" />](https://github.com/LGUG2Z/komorebi)
+## [Komorebi](https://github.com/LGUG2Z/komorebi) [<img src="https://raw.githubusercontent.com/ImNohy/Winfiles/assets/logos/komorebi.svg" height="26" align="right" />](https://github.com/LGUG2Z/komorebi)
 A tiling window manager for Windows and macOS.
 
 <table>
   <tr>
     <td align="center">
-      <img src="./komorebi.png" /><br>
+      <img src="https://raw.githubusercontent.com/ImNohy/Winfiles/assets/setup/komorebi/komorebi.png" /><br>
       <p><sub><b>Komorebi</b> &mdash; tiled and floating windows</sub></p>
     </td>
   </tr>
@@ -112,18 +112,18 @@ A tiling window manager for Windows and macOS.
 
 <br>
 
-## [VSCode](https://github.com/microsoft/vscode) [<img src="VSCode.png" height="26" align="right" />](https://github.com/microsoft/vscode)
+## [VSCode](https://github.com/microsoft/vscode) [<img src="https://raw.githubusercontent.com/ImNohy/Winfiles/assets/logos/vscode.png" height="26" align="right" />](https://github.com/microsoft/vscode)
 A cross-platform feature-rich text editor.
 <table>
   <tr>
     <td align="center">
-      <img src="./vscode editor.png" /><br>
+      <img src="https://raw.githubusercontent.com/ImNohy/Winfiles/assets/setup/vscode/vscode.png" /><br>
       <p><sub><b>VS Code</b> &mdash; custom UI layout & Rosé Pine theme</sub></p>
     </td>
   </tr>
 </table>
 
-## [Rosé Pine](https://github.com/rose-pine/rose-pine-theme) [<img src="RosePine.png" height="26" align="right" />](https://github.com/rose-pine/rose-pine-theme)
+## [Rosé Pine](https://github.com/rose-pine/rose-pine-theme) [<img src="https://raw.githubusercontent.com/ImNohy/Winfiles/assets/logos/rose-pine.png" height="26" align="right" />](https://github.com/rose-pine/rose-pine-theme)
 All natural pine, faux fur and a bit of soho vibes color palette featuring 1 light and 2 dark variants.
 
-<img src="./palettes.svg" width="100%" />
+<img src="https://raw.githubusercontent.com/ImNohy/Winfiles/assets/setup/rose-pine/palettes.svg" width="100%" />
