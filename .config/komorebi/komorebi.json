@@ -1,5 +1,5 @@
 {
-    "$schema": "https://githubusercontent.com",
+    "$schema": "https://raw.githubusercontent.com/LGUG2Z/komorebi/refs/heads/master/schema.json",
     "app_specific_configuration_path": "$Env:KOMOREBI_CONFIG_HOME/applications.json",
 
     "animation": {
@@ -104,7 +104,8 @@
 
         {
             "kind": "Exe",
-            "id": "yasb.exe"
+            "id": "yasb.exe",
+            "matching_strategy": "Equals"
         }
     ]
 }

@@ -1,6 +1,6 @@
 # yaml-language-server: $schema=https://raw.githubusercontent.com/amnweb/yasb/main/schema.json
 
-watch_stylesheet: true
+watch_stylesheet: false
 watch_config: false
 debug: false
 update_check: false
@@ -285,7 +285,7 @@ widgets:
   #         key_replace: "["
   #       - key: "oem_6"
   #         key_replace: "]"
- 
+
   # todo:
   #   type: "yasb.todo.TodoWidget"
   #   options:
